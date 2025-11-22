@@ -1,0 +1,81 @@
+@import "../../vars.css";
+
+.container {
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #576cbc 0%, #132a53 100%);
+  box-shadow: 0 16px 14px 0 #04152d;
+  padding: 18px 24px;
+  max-width: 325px;
+  height: 580px;
+}
+
+.image {
+  margin-bottom: 26px;
+  border-radius: 10px;
+  height: 200px;
+}
+
+.title {
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.description {
+  margin-top: 6px;
+  font-size: 17px;
+  font-weight: 300;
+  margin-bottom: 12px;
+  height: 105px;
+  overflow-y: auto;
+  scrollbar-color: var(--color-dark) rgba(0,0,255,0);
+}
+
+.skills {
+  width: 100%;
+  height: 59px;
+  margin-top: 8px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 7px;
+  list-style: none;
+  overflow-y: auto;
+  text-align: center;
+  scrollbar-color: var(--color-dark) rgba(0,0,255,0);
+}
+
+.skill {
+  font-size: 17px;
+  font-weight: 400;
+  border-radius: 100px;
+  background: var(--color-dark);
+  padding: 2px 22px;
+  height: 26px;
+  width: 115px;
+  word-spacing: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+}
+
+.links {
+  width: 100%;
+  margin-top: 26px;
+  display: flex;
+  justify-content: space-around;
+  
+}
+
+.link {
+  text-decoration: none;
+  color: var(--color-text);
+  font-size: 25px;
+  font-weight: 600;
+  border-radius: 100px;
+  background: var(--color-primary);
+  padding: 3px 22px;
+  
+}

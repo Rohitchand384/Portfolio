@@ -1,0 +1,26 @@
+[
+    {
+      "title": "IoT Based Polluted Gas Detection System",
+      "imageSrc": "projects/iot.png",
+      "description": "This project build by using SENSEnuts platform. Purpose of the project is to detect leakage of gas in industry, and we can access the data through our device from cloud or any local server.",
+      "skills": ["IoT", "Embedded System", "HTML", "CSS","Wireless Communication"],
+      "demo": "https://www.example.com",
+      "source": "https://github.com/Rohitchand384/IoT-Based-Polluted-Gas-Detection-System.git"
+    },
+    {
+      "title": "Heart Disease Prediction System",
+      "imageSrc": "projects/hdp.png",
+      "description": "This project build by utilizing Data Science, Machine Learning and Python employing various algorithms with an accuracy rate of 80%.",
+      "skills": ["Python", "Pandas", "Matplotlib"],
+      "demo": "https://www.example.com",
+      "source": "https://github.com/Rohitchand384/Heart-Disease-Prediction-using-Python-and-ML.git"
+    },
+    {
+      "title": "Invoice Generator using Python",
+      "imageSrc": "projects/pig.png",
+      "description": "The invoice generator project using Python and Tkinter creates a desktop application that automates the creation of invoices. Users can input client details, product descriptions, quantity, and unit price. The application calculates the total cost, formats the invoice, displays it, and allows saving it as a docx file.",
+      "skills": ["Python", "Tkinter", "Docxtpl","MS Word"],
+      "demo": "https://www.example.com",
+      "source": "https://github.com/Rohitchand384/Invoice-Generator-using-Python.git"
+    }
+  ]

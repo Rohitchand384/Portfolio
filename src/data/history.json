@@ -1,0 +1,18 @@
+[
+    {
+      "role": "Associate Software Engineer",
+      "organisation": "Tech Mahindra",
+      "startDate": "Sept, 2024",
+      "endDate": "Present",
+      "experiences": [],
+      "imageSrc": "history/techm.png"
+    },
+    {
+      "role": "Data Science and Machine Learning Intern",
+      "organisation": "Ardent Computech Pvt. Ltd.",
+      "startDate": "Jun, 2023",
+      "endDate": "Jul, 2023",
+      "experiences": ["Worked on Heart Disease Prediction System using Data Science, Machine Learning and Python with accuracy 80%."],
+      "imageSrc": "history/ardent.png"
+    }
+  ]

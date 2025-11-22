@@ -1,0 +1,29 @@
+[
+    {
+      "degree": "B-Tech",
+      "dept": "Electronics & Communication Engineering (ECE)",
+      "startDate": "2021",
+      "endDate": "2024",
+      "inst": "Heritage Institute of Technology, Kolkata (HIT-K)",
+      "imageSrc": "education/hitk.png"
+    },
+
+    {
+        "degree": "Diploma in Engineering",
+        "dept": "Electronics & Tele-Communication Engineering (ETCE)",
+        "startDate": "2018",
+        "endDate": "2021",
+        "inst": "K.G. Engineering Institute",
+        "imageSrc": "education/kgei.png"
+      },
+
+      {
+        "degree": "Madhyamik / 10th Passed",
+        "dept": "Schooling",
+        "startDate": "",
+        "endDate": "2018",
+        "inst": "Vishnupur High School",
+        "imageSrc": "education/vhs.png"
+      }
+    
+  ]
